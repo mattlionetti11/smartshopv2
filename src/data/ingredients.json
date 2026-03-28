@@ -1,0 +1,730 @@
+[
+  {
+    "id": "ing-1111-1111-1111-111111111111",
+    "name": "Chicken Breast",
+    "cost": 5.0,
+    "macros": {
+      "calories": 200,
+      "protein": 30,
+      "carbs": 0,
+      "fat": 5
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-2222-2222-2222-222222222222",
+    "name": "Tortillas",
+    "cost": 2.0,
+    "macros": {
+      "calories": 150,
+      "protein": 5,
+      "carbs": 30,
+      "fat": 2
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-3333-3333-3333-333333333333",
+    "name": "Avocado",
+    "cost": 1.5,
+    "macros": {
+      "calories": 160,
+      "protein": 2,
+      "carbs": 9,
+      "fat": 15
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1001",
+    "name": "White Rice",
+    "cost": 1.0,
+    "macros": {
+      "calories": 200,
+      "protein": 4,
+      "carbs": 45,
+      "fat": 1
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1002",
+    "name": "Brown Rice",
+    "cost": 1.2,
+    "macros": {
+      "calories": 216,
+      "protein": 5,
+      "carbs": 45,
+      "fat": 2
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1003",
+    "name": "Bell Pepper",
+    "cost": 0.9,
+    "macros": {
+      "calories": 24,
+      "protein": 1,
+      "carbs": 6,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1004",
+    "name": "Onion",
+    "cost": 0.5,
+    "macros": {
+      "calories": 44,
+      "protein": 1,
+      "carbs": 10,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1005",
+    "name": "Garlic",
+    "cost": 0.2,
+    "macros": {
+      "calories": 18,
+      "protein": 1,
+      "carbs": 4,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1006",
+    "name": "Olive Oil",
+    "cost": 0.5,
+    "macros": {
+      "calories": 119,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 14
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1007",
+    "name": "Tomato",
+    "cost": 0.7,
+    "macros": {
+      "calories": 22,
+      "protein": 1,
+      "carbs": 5,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1008",
+    "name": "Lettuce",
+    "cost": 0.6,
+    "macros": {
+      "calories": 5,
+      "protein": 0,
+      "carbs": 1,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1009",
+    "name": "Cheddar Cheese",
+    "cost": 1.2,
+    "macros": {
+      "calories": 113,
+      "protein": 7,
+      "carbs": 1,
+      "fat": 9
+    },
+    "allergen": "dairy",
+    "photo": null
+  },
+  {
+    "id": "ing-1010",
+    "name": "Feta Cheese",
+    "cost": 1.5,
+    "macros": {
+      "calories": 75,
+      "protein": 4,
+      "carbs": 1,
+      "fat": 6
+    },
+    "allergen": "dairy",
+    "photo": null
+  },
+  {
+    "id": "ing-1011",
+    "name": "Greek Yogurt",
+    "cost": 1.0,
+    "macros": {
+      "calories": 100,
+      "protein": 17,
+      "carbs": 6,
+      "fat": 0
+    },
+    "allergen": "dairy",
+    "photo": null
+  },
+  {
+    "id": "ing-1012",
+    "name": "Salmon Fillet",
+    "cost": 7.0,
+    "macros": {
+      "calories": 367,
+      "protein": 39,
+      "carbs": 0,
+      "fat": 22
+    },
+    "allergen": "fish",
+    "photo": null
+  },
+  {
+    "id": "ing-1013",
+    "name": "Shrimp",
+    "cost": 6.0,
+    "macros": {
+      "calories": 100,
+      "protein": 24,
+      "carbs": 0,
+      "fat": 1
+    },
+    "allergen": "shellfish",
+    "photo": null
+  },
+  {
+    "id": "ing-1014",
+    "name": "Ground Beef (90% lean)",
+    "cost": 5.0,
+    "macros": {
+      "calories": 250,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 17
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1015",
+    "name": "Ground Turkey",
+    "cost": 4.5,
+    "macros": {
+      "calories": 220,
+      "protein": 27,
+      "carbs": 0,
+      "fat": 12
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1016",
+    "name": "Spaghetti",
+    "cost": 1.0,
+    "macros": {
+      "calories": 200,
+      "protein": 7,
+      "carbs": 42,
+      "fat": 1
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-1017",
+    "name": "Penne Pasta",
+    "cost": 1.0,
+    "macros": {
+      "calories": 200,
+      "protein": 7,
+      "carbs": 42,
+      "fat": 1
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-1018",
+    "name": "Marinara Sauce",
+    "cost": 1.5,
+    "macros": {
+      "calories": 80,
+      "protein": 2,
+      "carbs": 14,
+      "fat": 2
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1019",
+    "name": "Rolled Oats",
+    "cost": 0.5,
+    "macros": {
+      "calories": 150,
+      "protein": 5,
+      "carbs": 27,
+      "fat": 3
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-1020",
+    "name": "Mixed Berries",
+    "cost": 2.0,
+    "macros": {
+      "calories": 70,
+      "protein": 1,
+      "carbs": 17,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1021",
+    "name": "Banana",
+    "cost": 0.3,
+    "macros": {
+      "calories": 105,
+      "protein": 1,
+      "carbs": 27,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1022",
+    "name": "Eggs",
+    "cost": 0.4,
+    "macros": {
+      "calories": 78,
+      "protein": 6,
+      "carbs": 1,
+      "fat": 5
+    },
+    "allergen": "eggs",
+    "photo": null
+  },
+  {
+    "id": "ing-1023",
+    "name": "Milk",
+    "cost": 0.5,
+    "macros": {
+      "calories": 103,
+      "protein": 8,
+      "carbs": 12,
+      "fat": 2
+    },
+    "allergen": "dairy",
+    "photo": null
+  },
+  {
+    "id": "ing-1024",
+    "name": "All-purpose Flour",
+    "cost": 0.6,
+    "macros": {
+      "calories": 110,
+      "protein": 3,
+      "carbs": 23,
+      "fat": 0
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-1025",
+    "name": "Baking Powder",
+    "cost": 0.1,
+    "macros": {
+      "calories": 2,
+      "protein": 0,
+      "carbs": 1,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1026",
+    "name": "Maple Syrup",
+    "cost": 0.7,
+    "macros": {
+      "calories": 52,
+      "protein": 0,
+      "carbs": 13,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1027",
+    "name": "Black Beans",
+    "cost": 1.0,
+    "macros": {
+      "calories": 227,
+      "protein": 15,
+      "carbs": 41,
+      "fat": 1
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1028",
+    "name": "Kidney Beans",
+    "cost": 1.0,
+    "macros": {
+      "calories": 225,
+      "protein": 15,
+      "carbs": 40,
+      "fat": 1
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1029",
+    "name": "Corn Kernels",
+    "cost": 0.8,
+    "macros": {
+      "calories": 140,
+      "protein": 4,
+      "carbs": 31,
+      "fat": 2
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1030",
+    "name": "Cilantro",
+    "cost": 0.5,
+    "macros": {
+      "calories": 1,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1031",
+    "name": "Lime",
+    "cost": 0.4,
+    "macros": {
+      "calories": 20,
+      "protein": 0,
+      "carbs": 7,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1032",
+    "name": "Spinach",
+    "cost": 1.0,
+    "macros": {
+      "calories": 23,
+      "protein": 3,
+      "carbs": 4,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1033",
+    "name": "Broccoli",
+    "cost": 1.2,
+    "macros": {
+      "calories": 55,
+      "protein": 4,
+      "carbs": 11,
+      "fat": 1
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1034",
+    "name": "Carrots",
+    "cost": 0.7,
+    "macros": {
+      "calories": 50,
+      "protein": 1,
+      "carbs": 12,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1035",
+    "name": "Zucchini",
+    "cost": 0.8,
+    "macros": {
+      "calories": 33,
+      "protein": 2,
+      "carbs": 7,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1036",
+    "name": "Mushrooms",
+    "cost": 1.0,
+    "macros": {
+      "calories": 22,
+      "protein": 3,
+      "carbs": 2,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1037",
+    "name": "Soy Sauce",
+    "cost": 0.3,
+    "macros": {
+      "calories": 8,
+      "protein": 1,
+      "carbs": 1,
+      "fat": 0
+    },
+    "allergen": "soy",
+    "photo": null
+  },
+  {
+    "id": "ing-1038",
+    "name": "Sesame Oil",
+    "cost": 0.5,
+    "macros": {
+      "calories": 120,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 14
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1039",
+    "name": "Tortilla Chips",
+    "cost": 1.5,
+    "macros": {
+      "calories": 140,
+      "protein": 2,
+      "carbs": 19,
+      "fat": 7
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1040",
+    "name": "Salsa",
+    "cost": 1.0,
+    "macros": {
+      "calories": 20,
+      "protein": 1,
+      "carbs": 4,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1041",
+    "name": "Sour Cream",
+    "cost": 1.0,
+    "macros": {
+      "calories": 120,
+      "protein": 2,
+      "carbs": 2,
+      "fat": 10
+    },
+    "allergen": "dairy",
+    "photo": null
+  },
+  {
+    "id": "ing-1042",
+    "name": "Whole Wheat Bread",
+    "cost": 1.8,
+    "macros": {
+      "calories": 120,
+      "protein": 6,
+      "carbs": 20,
+      "fat": 2
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-1043",
+    "name": "Sourdough Bread",
+    "cost": 2.2,
+    "macros": {
+      "calories": 120,
+      "protein": 5,
+      "carbs": 22,
+      "fat": 1
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-1044",
+    "name": "Parmesan Cheese",
+    "cost": 1.3,
+    "macros": {
+      "calories": 110,
+      "protein": 10,
+      "carbs": 1,
+      "fat": 7
+    },
+    "allergen": "dairy",
+    "photo": null
+  },
+  {
+    "id": "ing-1045",
+    "name": "Cucumber",
+    "cost": 0.7,
+    "macros": {
+      "calories": 16,
+      "protein": 1,
+      "carbs": 4,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1046",
+    "name": "Cherry Tomatoes",
+    "cost": 1.5,
+    "macros": {
+      "calories": 30,
+      "protein": 1,
+      "carbs": 7,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1047",
+    "name": "Chickpeas",
+    "cost": 1.0,
+    "macros": {
+      "calories": 210,
+      "protein": 11,
+      "carbs": 35,
+      "fat": 3
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1048",
+    "name": "Pita Bread",
+    "cost": 1.2,
+    "macros": {
+      "calories": 170,
+      "protein": 6,
+      "carbs": 33,
+      "fat": 1
+    },
+    "allergen": "gluten",
+    "photo": null
+  },
+  {
+    "id": "ing-1049",
+    "name": "Cumin",
+    "cost": 0.1,
+    "macros": {
+      "calories": 8,
+      "protein": 0,
+      "carbs": 1,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-1050",
+    "name": "Paprika",
+    "cost": 0.1,
+    "macros": {
+      "calories": 6,
+      "protein": 0,
+      "carbs": 1,
+      "fat": 0
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-2053",
+    "name": "Celery",
+    "cost": 1.0,
+    "macros": {
+      "calories": 50,
+      "protein": 2,
+      "carbs": 8,
+      "fat": 1
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-2054",
+    "name": "Peas",
+    "cost": 1.0,
+    "macros": {
+      "calories": 50,
+      "protein": 2,
+      "carbs": 8,
+      "fat": 1
+    },
+    "allergen": null,
+    "photo": null
+  },
+  {
+    "id": "ing-2055",
+    "name": "Canned Tuna",
+    "cost": 2.0,
+    "macros": {
+      "calories": 120,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 1
+    },
+    "allergen": "fish",
+    "photo": null
+  }
+]

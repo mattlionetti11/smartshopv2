@@ -1,0 +1,236 @@
+[
+  {
+    "id": "1558d642-0831-4db3-a19b-4c04652a27ae",
+    "title": "Appetizers",
+    "systemImage": "appetizers",
+    "mode": "idea"
+  },
+  {
+    "id": "9f730249-e6d3-499b-840c-85d457438bdf",
+    "title": "Tacos",
+    "systemImage": "tacos",
+    "mode": "idea"
+  },
+  {
+    "id": "ab9c7f18-be3e-4b73-add1-0e8a6c142384",
+    "title": "Breakfast",
+    "systemImage": "breakfast",
+    "mode": "idea"
+  },
+  {
+    "id": "40cee47e-3ae4-4ecd-a7ba-5b1fbf47c97a",
+    "title": "Brunch",
+    "systemImage": "brunch",
+    "mode": "idea"
+  },
+  {
+    "id": "a3471e63-aa9f-4e14-812b-bd7a209a8e23",
+    "title": "Easter Brunch",
+    "systemImage": "easterbrunch",
+    "mode": "idea"
+  },
+  {
+    "id": "3e9a3d09-7d98-497d-8783-fb71c9eeca05",
+    "title": "Budget Dinners",
+    "systemImage": "budgetdinners",
+    "mode": "idea"
+  },
+  {
+    "id": "548ece72-8bc5-4d68-ac8d-513786843221",
+    "title": "High-Protein Low-Calorie",
+    "systemImage": "high-proteinlow-calorie",
+    "mode": "idea"
+  },
+  {
+    "id": "cbf5370c-574c-4d22-b48a-3ca168b56fe6",
+    "title": "Family Dinners",
+    "systemImage": "familydinners",
+    "mode": "idea"
+  },
+  {
+    "id": "66666666-6666-6666-6666-666666666666",
+    "title": "Vegetarian",
+    "systemImage": "vegetarian",
+    "mode": "idea"
+  },
+  {
+    "id": "bcd6fa01-3154-4da7-9e73-6f6e6791a9d6",
+    "title": "Italian Night",
+    "systemImage": "italiannight",
+    "mode": "idea"
+  },
+  {
+    "id": "38212128-3ee5-4011-889b-e8c6272fbbb3",
+    "title": "Italian Pasta Night",
+    "systemImage": "italianpastanight",
+    "mode": "idea"
+  },
+  {
+    "id": "3d409d45-c9ce-4927-ba15-f0a339f4fa30",
+    "title": "Spicy Thai Night",
+    "systemImage": "spicythainight",
+    "mode": "idea"
+  },
+  {
+    "id": "0e63e7ef-e566-40f6-b282-91c7ef36c1ee",
+    "title": "Japanese Ramen Night",
+    "systemImage": "japaneseramennight",
+    "mode": "idea"
+  },
+  {
+    "id": "a0824258-75d8-43ed-9f68-790d25242adc",
+    "title": "Indian Curry Night",
+    "systemImage": "indiancurrynight",
+    "mode": "idea"
+  },
+  {
+    "id": "9b568104-e4a2-442f-bad5-462288bcd52f",
+    "title": "Mediterranean Mezze Spread",
+    "systemImage": "mediterraneanmezzespread",
+    "mode": "idea"
+  },
+  {
+    "id": "7096d771-88cb-422c-a84a-aad398074a12",
+    "title": "Korean BBQ Night",
+    "systemImage": "koreanbbqnight",
+    "mode": "idea"
+  },
+  {
+    "id": "d377c4ac-78da-487b-8d8e-d49060457367",
+    "title": "Summer Backyard BBQ",
+    "systemImage": "summerbackyardbbq",
+    "mode": "idea"
+  },
+  {
+    "id": "60a05f3b-cac9-4dde-8adc-fc0945c3c972",
+    "title": "Greek Island Dinner",
+    "systemImage": "greekislanddinner",
+    "mode": "idea"
+  },
+  {
+    "id": "d5a9cf02-e2e0-4b2c-9db6-78491272c1f8",
+    "title": "Mexican Fiesta",
+    "systemImage": "mexicanfiesta",
+    "mode": "idea"
+  },
+  {
+    "id": "722a6059-1265-45a9-973a-da32313c5742",
+    "title": "French Bistro Evening",
+    "systemImage": "frenchbistroevening",
+    "mode": "idea"
+  },
+  {
+    "id": "29599eb6-b40d-4ab2-bfa7-170430974eb8",
+    "title": "Fish Friday",
+    "systemImage": "fishfriday",
+    "mode": "idea"
+  },
+  {
+    "id": "cc59e244-52b2-4c66-9544-1bd143e52c97",
+    "title": "Meatless Monday",
+    "systemImage": "meatlessmonday",
+    "mode": "idea"
+  },
+  {
+    "id": "6d6548e5-5462-453b-ac0c-212854d7c18a",
+    "title": "Breakfast for Dinner",
+    "systemImage": "breakfastfordinner",
+    "mode": "idea"
+  },
+  {
+    "id": "0650b49b-8bae-41b7-b9b4-8e43a9767a2f",
+    "title": "On-the-Go Lunches",
+    "systemImage": "on-the-golunches",
+    "mode": "idea"
+  },
+  {
+    "id": "eeb3729c-4971-4bc4-821d-22b554863dc2",
+    "title": "Keto-Friendly Recipes",
+    "systemImage": "keto-friendlyrecipes",
+    "mode": "idea"
+  },
+  {
+    "id": "01f45cc2-921a-4365-95a9-0b5eb3bb4d49",
+    "title": "Vegan Protein Power",
+    "systemImage": "veganproteinpower",
+    "mode": "idea"
+  },
+  {
+    "id": "8808a2db-613e-45ce-9ef1-6de9293298d3",
+    "title": "Gluten-Free Family Dinner",
+    "systemImage": "gluten-freefamilydinner",
+    "mode": "idea"
+  },
+  {
+    "id": "9d79b832-2591-4b92-9b44-e5bada27b9de",
+    "title": "Dairy-Free Desserts",
+    "systemImage": "dairy-freedesserts",
+    "mode": "idea"
+  },
+  {
+    "id": "1d24a4cb-17f6-43ad-a0e1-fd419d0eadc8",
+    "title": "Diabetic-Friendly Meals",
+    "systemImage": "diabetic-friendlymeals",
+    "mode": "idea"
+  },
+  {
+    "id": "dd68969e-1ff3-49be-b320-f4596fc2e81a",
+    "title": "Mediterranean Diet Week",
+    "systemImage": "mediterraneandietweek",
+    "mode": "idea"
+  },
+  {
+    "id": "fe2f515f-f6b6-485e-86bc-24ba35fefaaf",
+    "title": "Comfort Food",
+    "systemImage": "comfortfood",
+    "mode": "idea"
+  },
+  {
+    "id": "aee4d6f6-39ee-4d16-89d7-5802f6e40cb0",
+    "title": "Weeknight Dinners",
+    "systemImage": "weeknightdinners",
+    "mode": "idea"
+  },
+  {
+    "id": "bd5a1965-7645-4468-abee-75fc0f5d3c67",
+    "title": "Meal Prep",
+    "systemImage": "mealprep",
+    "mode": "idea"
+  },
+  {
+    "id": "5289e340-ab0c-40f2-82ef-66759284cfae",
+    "title": "Date Night",
+    "systemImage": "datenight",
+    "mode": "idea"
+  },
+  {
+    "id": "7f3ef34e-5c58-4128-9dbf-f9bd384e607a",
+    "title": "Holiday Gatherings",
+    "systemImage": "holidaygatherings",
+    "mode": "idea"
+  },
+  {
+    "id": "7b551d58-0d57-45ff-8f75-da8fc1458987",
+    "title": "Low-Calorie Lunches",
+    "systemImage": "low-calorielunches",
+    "mode": "idea"
+  },
+  {
+    "id": "ee66d08f-554c-4c31-9bb1-4a8b836b9880",
+    "title": "Desserts",
+    "systemImage": "desserts",
+    "mode": "idea"
+  },
+  {
+    "id": "517aa18b-9d99-45f8-ae10-4fc72ac38084",
+    "title": "Heart-Healthy Dinners",
+    "systemImage": "heart-healthydinners",
+    "mode": "idea"
+  },
+  {
+    "id": "94e68972-65b0-4f7a-9ca3-6bf0f703cdbe",
+    "title": "Middle Eastern Feast",
+    "systemImage": "middleeasternfeast",
+    "mode": "idea"
+  }
+]
